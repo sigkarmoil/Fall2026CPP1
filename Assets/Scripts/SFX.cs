@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class SFX : MonoBehaviour
 {
-    public GameObject sfx_attack;
-    public GameObject sfx_jump;
-    public GameObject sfx_twirl;
-    public GameObject sfx_death;
-    public GameObject sfx_shoot;
+    public AudioSource sfx_attack;
+    public AudioSource sfx_jump;
+    public AudioSource sfx_twirl;
+    public AudioSource sfx_death;
+    public AudioSource sfx_shoot;
 
 
 

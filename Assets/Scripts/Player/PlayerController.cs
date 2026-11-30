@@ -143,8 +143,7 @@ public class PlayerController : MonoBehaviour
         {
             isAttack = false;
             anim.SetTrigger("regularAttack");
-            sfx.sfx_attack.SetActive(false);
-            sfx.sfx_attack.SetActive(true);
+            sfx.sfx_attack.Play();
             //rb.AddForce(Vector2.up * jumpForce * attackForceMultiplier, ForceMode2D.Impulse);
         }
         #endregion
@@ -153,6 +152,7 @@ public class PlayerController : MonoBehaviour
 
         if (jumpPressed && gndChk.isGrounded)
         {
+            sfx.sfx_attack.sfx_jump();
             gndChk.setGroundAfterJump();
             rb.linearVelocityY = 0f;
             rb.AddForce(Vector2.up * jumpForce , ForceMode2D.Impulse);
