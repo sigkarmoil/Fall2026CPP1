@@ -30,6 +30,8 @@ public class PlayerController : MonoBehaviour
 
     public Vector2 teleportLocation;
 
+    public SFX sfx;
+
     public bool canControl; // allow the input to be recognized. Turn off during cinematics
 
     private float defaultGravityScale;
@@ -93,11 +95,13 @@ public class PlayerController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
         respawner = GetComponent<respawnPlayer>();
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
         bc = GetComponent<CapsuleCollider2D>();
         anim = GetComponent<Animator>();
+        sfx = GetComponent<SFX>();
 
         gndChk = GetComponent<GroundCheck>();
         gndChk.Init(bc, rb);
@@ -139,6 +143,8 @@ public class PlayerController : MonoBehaviour
         {
             isAttack = false;
             anim.SetTrigger("regularAttack");
+            sfx.sfx_attack.SetActive(false);
+            sfx.sfx_attack.SetActive(true);
             //rb.AddForce(Vector2.up * jumpForce * attackForceMultiplier, ForceMode2D.Impulse);
         }
         #endregion
