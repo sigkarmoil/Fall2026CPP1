@@ -152,9 +152,10 @@ public class PlayerController : MonoBehaviour
 
         if (jumpPressed && gndChk.isGrounded)
         {
-            sfx.sfx_attack.sfx_jump();
+            
             gndChk.setGroundAfterJump();
             rb.linearVelocityY = 0f;
+            sfx.sfx_jump.Play();
             rb.AddForce(Vector2.up * jumpForce , ForceMode2D.Impulse);
         }
 
@@ -165,6 +166,7 @@ public class PlayerController : MonoBehaviour
         {
             isBoosting = false; //To do
             anim.SetTrigger("twirlingAttack");
+            sfx.sfx_twirl.Play();
             currentPower = 0;
         }
         #endregion
@@ -186,6 +188,7 @@ public class PlayerController : MonoBehaviour
 
         if (shootPressed && canShoot == true)
         {
+            sfx.sfx_shoot.Play();
             anim.SetTrigger("shoot");
             canShoot = false;
         }
@@ -301,7 +304,8 @@ public class PlayerController : MonoBehaviour
         // Restart: kill any existing motion
         Debug.Log("startBoost is happening");
         rb.linearVelocity = Vector2.zero;
-
+        sfx.sfx_parry.Play();
+        sfx.sfx_twirl.Stop();
 
         if (respawner != null && respawner.isRespawning) return;   // ignore late animation events
 
@@ -309,6 +313,7 @@ public class PlayerController : MonoBehaviour
         if (!isBoosting)
         {
             isBoosting = true;
+
             boostTargetY = rb.position.y + boostHeight;
             anim.SetTrigger("sommersault");
         }

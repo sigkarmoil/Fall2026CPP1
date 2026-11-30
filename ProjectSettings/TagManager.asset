@@ -6,6 +6,7 @@ TagManager:
   tags:
   - collectibles
   - spike
+  - playerAttackBox
   layers:
   - Default
   - TransparentFX

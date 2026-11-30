@@ -33,12 +33,14 @@ public class respawnPlayer : MonoBehaviour
 
     private PlayerController player;
     private Rigidbody2D rb;
+    public SFX sfx;
 
 
     void Awake()
     {
         player = GetComponent<PlayerController>();
         rb = GetComponent<Rigidbody2D>();
+        sfx = GetComponent<SFX>();
 
         if (cameraFollow == null)
             cameraFollow = FindFirstObjectByType<CameraFollow>();// TBR
@@ -62,6 +64,7 @@ public class respawnPlayer : MonoBehaviour
         if (player.currentHealth > 0)
         {
             StartCoroutine(respawnRoutine());
+            sfx.sfx_hurt.Play();
             Debug.Log($"Player Health: {player.currentHealth}");
         }
         else
