@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
     private static GameManager instance;
     public static GameManager Instance => instance;
 
+    #region Escape rule to be deleted later
     [Header("Scene names (must match Build Settings)")]
     [SerializeField] private string titleScene = "Title";
     [SerializeField] private string gameScene = "GameScene";
@@ -22,6 +23,8 @@ public class GameManager : MonoBehaviour
 
     [Header("ESC: when in this scene, load that scene")]
     [SerializeField] private List<EscapeRule> escapeRules = new List<EscapeRule>();
+
+    #endregion
 
     void Awake()
     {
@@ -35,20 +38,20 @@ public class GameManager : MonoBehaviour
         Destroy(gameObject);
     }
 
-    void Update()
-    {
-        if (!Input.GetKeyDown(KeyCode.Escape)) return;
+    //void Update()
+    //{
+    //    if (!Input.GetKeyDown(KeyCode.Escape)) return;
 
-        string current = SceneManager.GetActiveScene().name;
-        foreach (EscapeRule rule in escapeRules)
-        {
-            if (rule.whenInScene == current)
-            {
-                SceneManager.LoadScene(rule.loadScene);
-                return;
-            }
-        }
-    }
+    //    string current = SceneManager.GetActiveScene().name;
+    //    foreach (EscapeRule rule in escapeRules)
+    //    {
+    //        if (rule.whenInScene == current)
+    //        {
+    //            SceneManager.LoadScene(rule.loadScene);
+    //            return;
+    //        }
+    //    }
+    //}
 
     public void LoadTitle()
     {
