@@ -30,6 +30,8 @@ public class PlayerController : MonoBehaviour
 
     public Vector2 teleportLocation;
 
+    public SFX sfx;
+
     public bool canControl; // allow the input to be recognized. Turn off during cinematics
 
     private float defaultGravityScale;
@@ -93,11 +95,13 @@ public class PlayerController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
         respawner = GetComponent<respawnPlayer>();
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
         bc = GetComponent<CapsuleCollider2D>();
         anim = GetComponent<Animator>();
+        sfx = GetComponent<SFX>();
 
         gndChk = GetComponent<GroundCheck>();
         gndChk.Init(bc, rb);
@@ -139,6 +143,7 @@ public class PlayerController : MonoBehaviour
         {
             isAttack = false;
             anim.SetTrigger("regularAttack");
+            sfx.sfx_attack.Play();
             //rb.AddForce(Vector2.up * jumpForce * attackForceMultiplier, ForceMode2D.Impulse);
         }
         #endregion
@@ -147,8 +152,10 @@ public class PlayerController : MonoBehaviour
 
         if (jumpPressed && gndChk.isGrounded)
         {
+            
             gndChk.setGroundAfterJump();
             rb.linearVelocityY = 0f;
+            sfx.sfx_jump.Play();
             rb.AddForce(Vector2.up * jumpForce , ForceMode2D.Impulse);
         }
 
@@ -159,6 +166,7 @@ public class PlayerController : MonoBehaviour
         {
             isBoosting = false; //To do
             anim.SetTrigger("twirlingAttack");
+            sfx.sfx_twirl.Play();
             currentPower = 0;
         }
         #endregion
@@ -180,6 +188,7 @@ public class PlayerController : MonoBehaviour
 
         if (shootPressed && canShoot == true)
         {
+            sfx.sfx_shoot.Play();
             anim.SetTrigger("shoot");
             canShoot = false;
         }
@@ -295,7 +304,8 @@ public class PlayerController : MonoBehaviour
         // Restart: kill any existing motion
         Debug.Log("startBoost is happening");
         rb.linearVelocity = Vector2.zero;
-
+        sfx.sfx_parry.Play();
+        sfx.sfx_twirl.Stop();
 
         if (respawner != null && respawner.isRespawning) return;   // ignore late animation events
 
@@ -303,6 +313,7 @@ public class PlayerController : MonoBehaviour
         if (!isBoosting)
         {
             isBoosting = true;
+
             boostTargetY = rb.position.y + boostHeight;
             anim.SetTrigger("sommersault");
         }

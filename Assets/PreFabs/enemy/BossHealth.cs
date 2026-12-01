@@ -11,10 +11,12 @@ public class BossHealth : MonoBehaviour
     private int currentHealth;
     private bool isDefeated;
     private bool wasRespawning;
+    public SFX sfx;
 
     private void Awake()
     {
         currentHealth = maxHealth;
+        sfx = GetComponent<SFX>();
     }
 
     private void Update()
@@ -45,6 +47,7 @@ public class BossHealth : MonoBehaviour
     private void Defeat()
     {
         isDefeated = true;
+        sfx.sfx_boss_death.Play();
         Debug.Log("you win!");
         Destroy(objectToDestroy != null ? objectToDestroy : gameObject);
         camf.SetFollow();

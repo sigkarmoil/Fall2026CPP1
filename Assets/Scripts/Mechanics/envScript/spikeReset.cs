@@ -6,13 +6,23 @@ public class spikeReset : MonoBehaviour
 {
     [SerializeField] private respawnPlayer player;
 
-    private void OnTriggerEnter2D(Collider2D other) => tryRespawn(other.gameObject);
+    //private void OnTriggerEnter2D(Collider2D other) => tryRespawn(other.gameObject);
 
     private void OnCollisionEnter2D(Collision2D collision) => tryRespawn(collision.gameObject);
 
     private void tryRespawn(GameObject other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (other.CompareTag("Player")) {
+            player.respawn();
+        }
+        else if (other.CompareTag("playerAttackBox"))
+        {
+            return;
+        }
+        else
+        {
+            return;
+        }
 
         if (player == null)
         {
@@ -20,6 +30,8 @@ public class spikeReset : MonoBehaviour
             return;
         }
 
-        player.respawn();
+
+
+        
     }
 }
