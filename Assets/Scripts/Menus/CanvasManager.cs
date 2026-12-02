@@ -44,7 +44,7 @@ public class CanvasManager : MonoBehaviour
     void Start()
     {
         if (startButton)
-            startButton.onClick.AddListener(() => SceneManager.LoadScene("Game"));
+            startButton.onClick.AddListener(() => SceneManager.LoadScene("GameScene"));
         if (settingsButton)
             settingsButton.onClick.AddListener(() => SetMenu(MenuType.SettingsMenu));
         if (quitButton)
@@ -67,7 +67,10 @@ public class CanvasManager : MonoBehaviour
 
     void Awake()
     {
-        groundCheck = player.GetComponentInChildren<GroundCheck>();
+
+            groundCheck = player.GetComponentInChildren<GroundCheck>();
+
+
         //sfx = GetComponent<AudioSource>();
     }
 
