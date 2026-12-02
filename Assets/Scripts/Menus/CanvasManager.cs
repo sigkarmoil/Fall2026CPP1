@@ -23,6 +23,7 @@ public class CanvasManager : MonoBehaviour
     [SerializeField] private Button resumeButton;
     [SerializeField] private Button mainMenuButton;
 
+
     [Header("In-Game UI")]
     [SerializeField] private TMP_Text livesText;
 
@@ -32,12 +33,18 @@ public class CanvasManager : MonoBehaviour
     [SerializeField] private GameObject creditsMenu;
 
     [SerializeField] private GameObject pauseMenu;
+    
+    [Header("Player Controller")]
+    [SerializeField] private PlayerController player;
+    [SerializeField] private AudioSource sfx;
+    private GroundCheck groundCheck;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         if (startButton)
-            startButton.onClick.AddListener(() => SceneManager.LoadScene("Game"));
+            startButton.onClick.AddListener(() => SceneManager.LoadScene("GameScene"));
         if (settingsButton)
             settingsButton.onClick.AddListener(() => SetMenu(MenuType.SettingsMenu));
         if (quitButton)
@@ -45,15 +52,22 @@ public class CanvasManager : MonoBehaviour
         if (backButton)
             backButton.onClick.AddListener(() => SetMenu(MenuType.MainMenu));
         if (resumeButton)
-            resumeButton.onClick.AddListener(() => SetMenu(MenuType.None));
+            resumeButton.onClick.AddListener(() =>
+            {
+                SetMenu(MenuType.None);
+                Time.timeScale = 1;
+                player.canControl = true;
+            });
         if (mainMenuButton)
             mainMenuButton.onClick.AddListener(() => SceneManager.LoadScene("Title"));
 
-        //if (livesText) Live text program part 1
-        //{
-        //    livesText.text = $"Lives: {GameManager.Instance.lives}";
-        //    GameManager.Instance.OnLivesChanged.AddListener((lives) => livesText.text = $"Lives: {lives}"); // Subscribe to the OnLivesChanged event
-        //}
+        if (livesText && player)
+            UpdateLivesText(player.currentHealth);
+    }
+
+    void Awake()
+    {
+        if (player) groundCheck = player.GetComponentInChildren<GroundCheck>();
     }
 
     // Update is called once per frame
@@ -66,10 +80,22 @@ public class CanvasManager : MonoBehaviour
             if (pauseMenu.activeSelf)
             {
                 SetMenu(MenuType.None);
+                Time.timeScale = 1;
+                player.canControl = true;
             }
             else
             {
-                SetMenu(MenuType.PauseMenu);
+                if (groundCheck.isGrounded)
+                {
+                    SetMenu(MenuType.PauseMenu);
+                    Time.timeScale = 0;
+                    player.canControl = false;
+                }
+                else
+                {
+                    sfx.Play();
+                }
+                
             }
         }
     }
@@ -109,5 +135,10 @@ public class CanvasManager : MonoBehaviour
         if (settingsMenu) settingsMenu.SetActive(type == MenuType.SettingsMenu);
         if (pauseMenu) pauseMenu.SetActive(type == MenuType.PauseMenu);
         if (creditsMenu) creditsMenu.SetActive(type == MenuType.CreditsMenu);
+    }
+
+    public void UpdateLivesText(int health)
+    {
+        if (livesText) livesText.text = $"Lives: {health}";
     }
 }

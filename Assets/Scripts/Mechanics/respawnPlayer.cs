@@ -34,7 +34,7 @@ public class respawnPlayer : MonoBehaviour
     private PlayerController player;
     private Rigidbody2D rb;
     public SFX sfx;
-
+    [SerializeField] private CanvasManager canvasManager;
 
     void Awake()
     {
@@ -58,8 +58,11 @@ public class respawnPlayer : MonoBehaviour
         ++respawnCount;
         if (respawnCount != 1) return;
 
-        // Exactly one damage tick per respawn-causing contact.
+        // Exactly one damage tick per respawn-causing contact. Then call Canvas Manager to trigger UpdateLivesText
+  
         player.currentHealth = Mathf.Max(0, player.currentHealth - damagePerHit);
+        if (canvasManager) canvasManager.UpdateLivesText(player.currentHealth);
+
 
         if (player.currentHealth > 0)
         {

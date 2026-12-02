@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private string titleScene = "Title";
     [SerializeField] private string gameScene = "GameScene";
     [SerializeField] private string gameOverScene = "GameOver";
+    [SerializeField] private string gameFinished = "GameOver";
 
     [Header("ESC: when in this scene, load that scene")]
     [SerializeField] private List<EscapeRule> escapeRules = new List<EscapeRule>();
@@ -66,5 +67,9 @@ public class GameManager : MonoBehaviour
     public void LoadGameOver()
     {
         SceneManager.LoadScene(gameOverScene);
+    }
+    public void LoadGameEnds()
+    {
+        SceneManager.LoadScene(gameFinished);
     }
 }

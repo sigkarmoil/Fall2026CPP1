@@ -10,6 +10,7 @@ public class SFX : MonoBehaviour
     public AudioSource sfx_parry;
     public AudioSource sfx_hurt;
     public AudioSource sfx_boss_death;
+    public AudioSource sfx_denied;
 
 
 
