@@ -67,11 +67,7 @@ public class CanvasManager : MonoBehaviour
 
     void Awake()
     {
-
-            groundCheck = player.GetComponentInChildren<GroundCheck>();
-
-
-        //sfx = GetComponent<AudioSource>();
+        if (player) groundCheck = player.GetComponentInChildren<GroundCheck>();
     }
 
     // Update is called once per frame

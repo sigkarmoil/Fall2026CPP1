@@ -19,7 +19,7 @@ public class PlayerController : MonoBehaviour
     public float jumpForce = 5f;
 
     public bool canShoot = false;
-    public bool canTwirl = false;
+    public bool canTwirl = true;
     [SerializeField] int damageTaken = 5;
     public Rigidbody2D rb;
 
@@ -123,6 +123,7 @@ public class PlayerController : MonoBehaviour
         if (gndChk.checkGround() == true)
         {
             isAttack = true;
+            currentPower=1;
         }
         #endregion
         #endregion
