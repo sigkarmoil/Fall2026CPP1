@@ -895,6 +895,8 @@ MonoBehaviour:
   settingsMenu: {fileID: 1600978403}
   creditsMenu: {fileID: 0}
   pauseMenu: {fileID: 0}
+  player: {fileID: 0}
+  sfx: {fileID: 0}
 --- !u!114 &954152577
 MonoBehaviour:
   m_ObjectHideFlags: 0

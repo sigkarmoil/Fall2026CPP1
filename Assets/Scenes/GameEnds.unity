@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.6, y: 0.2}
   m_AnchorMax: {x: 0.8, y: 0.5}
-  m_AnchoredPosition: {x: -515, y: 136}
+  m_AnchoredPosition: {x: -515, y: 156}
   m_SizeDelta: {x: -161.00003, y: 10.833679}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &49807759
@@ -345,7 +345,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1016,7 +1016,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.6, y: 0.2}
   m_AnchorMax: {x: 0.8, y: 0.5}
-  m_AnchoredPosition: {x: -509, y: 89.000015}
+  m_AnchoredPosition: {x: -509, y: 110}
   m_SizeDelta: {x: -161.00003, y: 10.833679}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1460521510
@@ -1057,7 +1057,6 @@ MonoBehaviour:
 
     kuzu420 - Pixabay
 
-    
 
     Sprites
 
@@ -1071,13 +1070,11 @@ MonoBehaviour:
 
     dani maccari - collectibles
 
-    
 
     Font
 
     Vladimir Nikolic - Technology
 
-    
 
     Music
 
