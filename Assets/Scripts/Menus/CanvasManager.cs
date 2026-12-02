@@ -52,7 +52,12 @@ public class CanvasManager : MonoBehaviour
         if (backButton)
             backButton.onClick.AddListener(() => SetMenu(MenuType.MainMenu));
         if (resumeButton)
-            resumeButton.onClick.AddListener(() => SetMenu(MenuType.None));
+            resumeButton.onClick.AddListener(() =>
+            {
+                SetMenu(MenuType.None);
+                Time.timeScale = 1;
+                player.canControl = true;
+            });
         if (mainMenuButton)
             mainMenuButton.onClick.AddListener(() => SceneManager.LoadScene("Title"));
 
@@ -76,12 +81,16 @@ public class CanvasManager : MonoBehaviour
             if (pauseMenu.activeSelf)
             {
                 SetMenu(MenuType.None);
+                Time.timeScale = 1;
+                player.canControl = true;
             }
             else
             {
                 if (groundCheck.isGrounded)
                 {
                     SetMenu(MenuType.PauseMenu);
+                    Time.timeScale = 0;
+                    player.canControl = false;
                 }
                 else
                 {

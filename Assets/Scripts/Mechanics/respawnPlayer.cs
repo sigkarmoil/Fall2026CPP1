@@ -59,6 +59,7 @@ public class respawnPlayer : MonoBehaviour
         if (respawnCount != 1) return;
 
         // Exactly one damage tick per respawn-causing contact. Then call Canvas Manager to trigger UpdateLivesText
+  
         player.currentHealth = Mathf.Max(0, player.currentHealth - damagePerHit);
         if (canvasManager) canvasManager.UpdateLivesText(player.currentHealth);
 
