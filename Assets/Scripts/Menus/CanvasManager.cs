@@ -23,6 +23,7 @@ public class CanvasManager : MonoBehaviour
     [SerializeField] private Button resumeButton;
     [SerializeField] private Button mainMenuButton;
 
+
     [Header("In-Game UI")]
     [SerializeField] private TMP_Text livesText;
 
@@ -32,6 +33,12 @@ public class CanvasManager : MonoBehaviour
     [SerializeField] private GameObject creditsMenu;
 
     [SerializeField] private GameObject pauseMenu;
+    
+    [Header("Player Controller")]
+    [SerializeField] private PlayerController player;
+    [SerializeField] private AudioSource sfx;
+    private GroundCheck groundCheck;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -49,11 +56,14 @@ public class CanvasManager : MonoBehaviour
         if (mainMenuButton)
             mainMenuButton.onClick.AddListener(() => SceneManager.LoadScene("Title"));
 
-        //if (livesText) Live text program part 1
-        //{
-        //    livesText.text = $"Lives: {GameManager.Instance.lives}";
-        //    GameManager.Instance.OnLivesChanged.AddListener((lives) => livesText.text = $"Lives: {lives}"); // Subscribe to the OnLivesChanged event
-        //}
+        if (livesText && player)
+            UpdateLivesText(player.currentHealth);
+    }
+
+    void Awake()
+    {
+        groundCheck = player.GetComponentInChildren<GroundCheck>();
+        //sfx = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -69,7 +79,15 @@ public class CanvasManager : MonoBehaviour
             }
             else
             {
-                SetMenu(MenuType.PauseMenu);
+                if (groundCheck.isGrounded)
+                {
+                    SetMenu(MenuType.PauseMenu);
+                }
+                else
+                {
+                    sfx.Play();
+                }
+                
             }
         }
     }
@@ -109,5 +127,10 @@ public class CanvasManager : MonoBehaviour
         if (settingsMenu) settingsMenu.SetActive(type == MenuType.SettingsMenu);
         if (pauseMenu) pauseMenu.SetActive(type == MenuType.PauseMenu);
         if (creditsMenu) creditsMenu.SetActive(type == MenuType.CreditsMenu);
+    }
+
+    public void UpdateLivesText(int health)
+    {
+        if (livesText) livesText.text = $"Lives: {health}";
     }
 }
