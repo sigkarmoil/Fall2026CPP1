@@ -9,6 +9,8 @@ public class TransitionSystem : MonoBehaviour
     public static Action vid_transition;
     public static Action<bool> img_transition; // true = white
     public static Action vid_finished;
+    public static Action transition_finished;
+
 
     private static TransitionSystem instance;
 
@@ -69,11 +71,12 @@ public class TransitionSystem : MonoBehaviour
         vid_finished?.Invoke(); // loads the game
         await Awaitable.NextFrameAsync(destroyCancellationToken); // keeps Title hidden while it loads
         maskBase.gameObject.SetActive(false);
+
     }
 
     private async void ClearUp(bool useWhite)
     {
-        if (maskBase.gameObject.activeSelf) return;
+        while (maskBase.gameObject.activeSelf) await Awaitable.NextFrameAsync(destroyCancellationToken);
 
         videoScreen.SetActive(false);
         darkImage.SetActive(!useWhite);
@@ -86,13 +89,13 @@ public class TransitionSystem : MonoBehaviour
         await Awaitable.NextFrameAsync(destroyCancellationToken); // let a new scene load
         await Awaitable.NextFrameAsync(destroyCancellationToken);
 
-        PlayerController player = FindAnyObjectByType<PlayerController>();
-        if (player != null) player.canControl = false;
+        //PlayerController player = FindAnyObjectByType<PlayerController>();
+        //if (player != null) player.canControl = false;
 
         await Grow();
-
-        if (player != null) player.canControl = true;
         maskBase.gameObject.SetActive(false);
+        transition_finished?.Invoke();
+
     }
 
     private async Awaitable Grow()

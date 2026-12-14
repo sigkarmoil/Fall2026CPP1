@@ -1,22 +1,23 @@
-
+using System;
 using UnityEngine;
 
 public class GameFinish : MonoBehaviour
 {
-    [SerializeField] GameManager manager;
-    [SerializeField] PlayerController player;
+    public static Action game_finished; // PlayerController listens
 
+    [SerializeField] private WhiteScreenFade whiteScreen;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private bool isFinishing = false;
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private async void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.layer == LayerMask.NameToLayer("player"))
-        {
-            manager.LoadGameEnds();
-        }
+        if (isFinishing=false && collision.gameObject.layer != LayerMask.NameToLayer("player")) return;
+        isFinishing = true; // only run once
+
+        WhiteScreenFade.fade_in?.Invoke();
+        await Awaitable.WaitForSecondsAsync(whiteScreen.fadeInTime, destroyCancellationToken);
+
+        game_finished?.Invoke();
+        GameManager.Instance.LoadGameEnds();
     }
-
-
-
 }
