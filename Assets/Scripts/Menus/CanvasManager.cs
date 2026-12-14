@@ -44,7 +44,10 @@ public class CanvasManager : MonoBehaviour
     void Start()
     {
         if (startButton)
-            startButton.onClick.AddListener(() => SceneManager.LoadScene("GameScene"));
+        {
+            startButton.onClick.AddListener(() => TransitionSystem.vid_transition?.Invoke());
+            TransitionSystem.vid_finished += GameManager.Instance.LoadGame;
+        }
         if (settingsButton)
             settingsButton.onClick.AddListener(() => SetMenu(MenuType.SettingsMenu));
         if (quitButton)
@@ -123,7 +126,8 @@ public class CanvasManager : MonoBehaviour
             resumeButton.onClick.RemoveAllListeners();
         if (mainMenuButton)
             mainMenuButton.onClick.RemoveAllListeners();
-        
+        TransitionSystem.vid_finished -= GameManager.Instance.LoadGame;
+
         //live Text Program part 2
         //if (livesText)
         //    GameManager.Instance.OnLivesChanged.RemoveAllListeners();
