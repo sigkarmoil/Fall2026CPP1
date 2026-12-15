@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: 07de996aada6727408915c3f42beef26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 137160806069038035
+    second: Font, Music, Illustration_0
+  - first:
+      213: 5810717038234458953
+    second: Font, Music, Illustration_1
+  - first:
+      213: -8639364733443376736
+    second: Font, Music, Illustration_2
+  - first:
+      213: 8846603142280005169
+    second: Font, Music, Illustration_3
+  - first:
+      213: -1704086202013748303
+    second: Font, Music, Illustration_4
+  - first:
+      213: 7397381319893229263
+    second: Font, Music, Illustration_5
+  - first:
+      213: -233273357731598488
+    second: Font, Music, Illustration_6
+  - first:
+      213: -1121813610329605258
+    second: Font, Music, Illustration_7
+  - first:
+      213: 3379183963466172304
+    second: Font, Music, Illustration_8
+  - first:
+      213: -6040298732426645714
+    second: Font, Music, Illustration_9
+  - first:
+      213: -2897762901402507384
+    second: Font, Music, Illustration_10
+  - first:
+      213: 7502869232439551282
+    second: Font, Music, Illustration_11
+  - first:
+      213: -6295934268646823143
+    second: Font, Music, Illustration_12
+  - first:
+      213: 5058894631670999239
+    second: Font, Music, Illustration_13
+  - first:
+      213: 4689141459468976809
+    second: Font, Music, Illustration_14
+  - first:
+      213: 7051856812122349618
+    second: Font, Music, Illustration_15
+  - first:
+      213: 2191797866109450571
+    second: Font, Music, Illustration_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Font, Music, Illustration_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 172
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbe9d2c60b47e100800000000000000
+      internalID: 137160806069038035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 163
+        width: 58
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b564a1c50d3a050800000000000000
+      internalID: 5810717038234458953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_2
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 163
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9f11a5c8fca1880800000000000000
+      internalID: -8639364733443376736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_3
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 146
+        width: 66
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1364474cfa275ca70800000000000000
+      internalID: 8846603142280005169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_4
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 138
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3735eb0aed958e0800000000000000
+      internalID: -1704086202013748303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 140
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce98501e17c8a660800000000000000
+      internalID: 7397381319893229263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_6
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 122
+        width: 87
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f68d8fd1f33ccf0800000000000000
+      internalID: -233273357731598488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 118
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bfa1c07748e60f0800000000000000
+      internalID: -1121813610329605258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 108
+        width: 66
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097091d39e545ee20800000000000000
+      internalID: 3379183963466172304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fa7744e4c8c2ca0800000000000000
+      internalID: -6040298732426645714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 94
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88729928ef319c7d0800000000000000
+      internalID: -2897762901402507384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 64
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23564c3a0db8f1860800000000000000
+      internalID: 7502869232439551282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_12
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 48
+        width: 114
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91be814d32950a8a0800000000000000
+      internalID: -6295934268646823143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_13
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 39
+        width: 54
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c861e44dddc43640800000000000000
+      internalID: 5058894631670999239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_14
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 37
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a28431305d231140800000000000000
+      internalID: 4689141459468976809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_15
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 30
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230a875886a3dd160800000000000000
+      internalID: 7051856812122349618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Font, Music, Illustration_16
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 48
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49b9eceb84da6e10800000000000000
+      internalID: 2191797866109450571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Font, Music, Illustration_0: 137160806069038035
+      Font, Music, Illustration_1: 5810717038234458953
+      Font, Music, Illustration_10: -2897762901402507384
+      Font, Music, Illustration_11: 7502869232439551282
+      Font, Music, Illustration_12: -6295934268646823143
+      Font, Music, Illustration_13: 5058894631670999239
+      Font, Music, Illustration_14: 4689141459468976809
+      Font, Music, Illustration_15: 7051856812122349618
+      Font, Music, Illustration_16: 2191797866109450571
+      Font, Music, Illustration_2: -8639364733443376736
+      Font, Music, Illustration_3: 8846603142280005169
+      Font, Music, Illustration_4: -1704086202013748303
+      Font, Music, Illustration_5: 7397381319893229263
+      Font, Music, Illustration_6: -233273357731598488
+      Font, Music, Illustration_7: -1121813610329605258
+      Font, Music, Illustration_8: 3379183963466172304
+      Font, Music, Illustration_9: -6040298732426645714
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
