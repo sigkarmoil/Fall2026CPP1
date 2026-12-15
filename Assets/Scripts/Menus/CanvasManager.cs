@@ -2,9 +2,11 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
+using System;
 
 public class CanvasManager : MonoBehaviour
 {
+    Action toTitle = () => SceneManager.LoadScene("Title");   // field, so it can be unsubscribed
     private enum MenuType
     {
         MainMenu,
@@ -62,10 +64,21 @@ public class CanvasManager : MonoBehaviour
                 player.canControl = true;
             });
         if (mainMenuButton)
-            mainMenuButton.onClick.AddListener(() => SceneManager.LoadScene("Title"));
+            mainMenuButton.onClick.AddListener(() =>
+            {
+                if (SceneManager.GetActiveScene().name == "GameEnds")
+                {
+                    mainMenuButton.interactable = false;
+                    DeliverySequence.delivery_start?.Invoke();
+                }
+                else SceneManager.LoadScene("Title");
+            });
 
         if (livesText && player)
             UpdateLivesText(player.currentHealth);
+
+        DeliverySequence.delivery_finished += toTitle;
+
     }
 
     void Awake()
@@ -127,6 +140,8 @@ public class CanvasManager : MonoBehaviour
         if (mainMenuButton)
             mainMenuButton.onClick.RemoveAllListeners();
         TransitionSystem.vid_finished -= GameManager.Instance.LoadGame;
+
+        DeliverySequence.delivery_finished -= toTitle;
 
         //live Text Program part 2
         //if (livesText)
