@@ -95,6 +95,8 @@ public class PlayerController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // Function to call transition
+      
 
         respawner = GetComponent<respawnPlayer>();
         rb = GetComponent<Rigidbody2D>();
@@ -110,7 +112,16 @@ public class PlayerController : MonoBehaviour
         rb.sleepMode = RigidbodySleepMode2D.NeverSleep;
         teleportLocation = rb.position;          // default checkpoint = where the level starts
         defaultGravityScale = rb.gravityScale;
+        startTransition();
     }
+    void startTransition()
+{
+        TransitionSystem.transition_finished += enableControl;
+        TransitionSystem.img_transition?.Invoke(false); // false = dark
+    }
+
+void enableControl() => canControl = true;
+void OnDestroy() => TransitionSystem.transition_finished -= enableControl;
 
     // Update is called once per frame
     void Update()

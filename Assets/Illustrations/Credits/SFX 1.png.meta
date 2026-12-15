@@ -1,0 +1,231 @@
+fileFormatVersion: 2
+guid: 8b6678c410ab9334dafa71e14a5e0750
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -872428701936626198
+    second: SFX 1_0
+  - first:
+      213: -7664234898838043790
+    second: SFX 1_1
+  - first:
+      213: 3058903378583297843
+    second: SFX 1_2
+  - first:
+      213: -4990032224938088221
+    second: SFX 1_3
+  - first:
+      213: -3353422583260143519
+    second: SFX 1_4
+  - first:
+      213: -224028163510880794
+    second: SFX 1_5
+  - first:
+      213: 234320032812422059
+    second: SFX 1_6
+  - first:
+      213: -9217279413797486616
+    second: SFX 1_7
+  - first:
+      213: -7813966003110705066
+    second: SFX 1_8
+  - first:
+      213: 436827119885837044
+    second: SFX 1_9
+  - first:
+      213: -3192296073325553280
+    second: SFX 1_10
+  - first:
+      213: 5252346468917539871
+    second: SFX 1_11
+  - first:
+      213: 5086880853784349037
+    second: SFX 1_12
+  - first:
+      213: -6839152717465916579
+    second: SFX 1_13
+  - first:
+      213: -3686034201617469984
+    second: SFX 1_14
+  - first:
+      213: -5643645602582259311
+    second: SFX 1_15
+  - first:
+      213: 4607884949777059826
+    second: SFX 1_16
+  - first:
+      213: -5937717210822303892
+    second: SFX 1_17
+  - first:
+      213: -8668865736267158034
+    second: SFX 1_18
+  - first:
+      213: 8456167153583522567
+    second: SFX 1_19
+  - first:
+      213: 7290822194008215284
+    second: SFX 1_20
+  - first:
+      213: 5008217672295895879
+    second: SFX 1_21
+  - first:
+      213: -6640987477417483411
+    second: SFX 1_22
+  - first:
+      213: -1928870741151625842
+    second: SFX 1_23
+  - first:
+      213: 8799594017483131302
+    second: SFX 1_24
+  - first:
+      213: -2754910029897983163
+    second: SFX 1_25
+  - first:
+      213: 1257401613071237449
+    second: SFX 1_26
+  - first:
+      213: -6306229330237150146
+    second: SFX 1_27
+  - first:
+      213: -7205939831303035034
+    second: SFX 1_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SFX 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 370
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 76, y: 0, z: 57, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae55639c7b284e3f0800000000000000
+      internalID: -872428701936626198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bfc20b0bce8d23c419cf60f41494a263
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":370.0,"y":203.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SFX 1_0: -872428701936626198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

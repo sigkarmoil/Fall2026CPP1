@@ -2,9 +2,11 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
+using System;
 
 public class CanvasManager : MonoBehaviour
 {
+    Action toTitle = () => SceneManager.LoadScene("Title");   // field, so it can be unsubscribed
     private enum MenuType
     {
         MainMenu,
@@ -44,7 +46,10 @@ public class CanvasManager : MonoBehaviour
     void Start()
     {
         if (startButton)
-            startButton.onClick.AddListener(() => SceneManager.LoadScene("GameScene"));
+        {
+            startButton.onClick.AddListener(() => TransitionSystem.vid_transition?.Invoke());
+            TransitionSystem.vid_finished += GameManager.Instance.LoadGame;
+        }
         if (settingsButton)
             settingsButton.onClick.AddListener(() => SetMenu(MenuType.SettingsMenu));
         if (quitButton)
@@ -59,10 +64,21 @@ public class CanvasManager : MonoBehaviour
                 player.canControl = true;
             });
         if (mainMenuButton)
-            mainMenuButton.onClick.AddListener(() => SceneManager.LoadScene("Title"));
+            mainMenuButton.onClick.AddListener(() =>
+            {
+                if (SceneManager.GetActiveScene().name == "GameEnds")
+                {
+                    mainMenuButton.interactable = false;
+                    DeliverySequence.delivery_start?.Invoke();
+                }
+                else SceneManager.LoadScene("Title");
+            });
 
         if (livesText && player)
             UpdateLivesText(player.currentHealth);
+
+        DeliverySequence.delivery_finished += toTitle;
+
     }
 
     void Awake()
@@ -123,7 +139,10 @@ public class CanvasManager : MonoBehaviour
             resumeButton.onClick.RemoveAllListeners();
         if (mainMenuButton)
             mainMenuButton.onClick.RemoveAllListeners();
-        
+        TransitionSystem.vid_finished -= GameManager.Instance.LoadGame;
+
+        DeliverySequence.delivery_finished -= toTitle;
+
         //live Text Program part 2
         //if (livesText)
         //    GameManager.Instance.OnLivesChanged.RemoveAllListeners();

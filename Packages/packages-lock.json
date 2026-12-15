@@ -1,5 +1,14 @@
 {
   "dependencies": {
+    "com.coffee.softmask-for-ugui": {
+      "version": "https://github.com/mob-sakai/SoftMaskForUGUI.git?path=Packages/src",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0"
+      },
+      "hash": "28eae66cb37c4bcd9a5bcfaa740789973a775ab3"
+    },
     "com.unity.2d.animation": {
       "version": "16.0.1",
       "depth": 0,
