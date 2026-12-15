@@ -10,6 +10,8 @@ public class DeliverySequence : MonoBehaviour
     [SerializeField] RectTransform burger;
     [SerializeField] RectTransform drone;
     [SerializeField] CanvasGroup shadow;
+    [SerializeField] CanvasGroup burgerGroup;
+    [SerializeField] CanvasGroup droneGroup;
 
     [Header("Start positions")]
     [SerializeField] Vector2 burgerStart = new Vector2(-129, 288.7912f);
@@ -41,6 +43,8 @@ public class DeliverySequence : MonoBehaviour
 
     IEnumerator Deliver()
     {
+        burgerGroup.alpha = 1;
+        droneGroup.alpha = 1;
         for (float t = 0; t < 1; t += Time.deltaTime / seconds)
         {
             float e = Mathf.Pow(t, accel1);

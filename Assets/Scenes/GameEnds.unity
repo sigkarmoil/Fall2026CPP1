@@ -206,6 +206,7 @@ GameObject:
   - component: {fileID: 37073407}
   - component: {fileID: 37073406}
   - component: {fileID: 37073405}
+  - component: {fileID: 37073408}
   m_Layer: 5
   m_Name: Drone
   m_TagString: Untagged
@@ -229,7 +230,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -129, y: 347}
+  m_AnchoredPosition: {x: -146.00002, y: 407.20874}
   m_SizeDelta: {x: 136.6402, y: 136.6402}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &37073405
@@ -292,6 +293,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 37073403}
   m_CullTransparentMesh: 1
+--- !u!225 &37073408
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 37073403}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &91194983
 GameObject:
   m_ObjectHideFlags: 0
@@ -1291,6 +1304,7 @@ GameObject:
   - component: {fileID: 1365950912}
   - component: {fileID: 1365950914}
   - component: {fileID: 1365950913}
+  - component: {fileID: 1365950915}
   m_Layer: 5
   m_Name: Burger
   m_TagString: Untagged
@@ -1314,7 +1328,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -129, y: 288.79123}
+  m_AnchoredPosition: {x: -146, y: 349}
   m_SizeDelta: {x: 136.6402, y: 136.6402}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1365950913
@@ -1355,6 +1369,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1365950911}
   m_CullTransparentMesh: 1
+--- !u!225 &1365950915
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365950911}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &1394149824
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1585,6 +1611,8 @@ MonoBehaviour:
   burger: {fileID: 1365950912}
   drone: {fileID: 37073404}
   shadow: {fileID: 1820762159}
+  burgerGroup: {fileID: 1365950915}
+  droneGroup: {fileID: 37073408}
   burgerStart: {x: -129, y: 288.7912}
   droneStart: {x: -129, y: 347}
   burgerEnd: {x: -118.3651, y: -130.6143}
