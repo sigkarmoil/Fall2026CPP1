@@ -11,7 +11,8 @@ public class SFX : MonoBehaviour
     public AudioSource sfx_hurt;
     public AudioSource sfx_boss_death;
     public AudioSource sfx_denied;
-
+    public AudioSource sfx_thud;
+    public AudioSource sfx_citynoise;
 
 
 

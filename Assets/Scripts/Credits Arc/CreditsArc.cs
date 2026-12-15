@@ -14,6 +14,7 @@ public class CreditsArc : MonoBehaviour
 
     }
 
+
     [SerializeField] private ArcImage[] images = new ArcImage[4];
     [SerializeField] private float delay = 2f;
     [SerializeField] private float moveTime = 5f;
